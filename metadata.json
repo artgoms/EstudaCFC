@@ -1,0 +1,6 @@
+{
+  "name": "Caderno CFC 2026",
+  "description": "Plataforma editorial de estudos para o Exame de Suficiência do CFC 2026 com apostila organizada, flashcards interativos ligados ao conteúdo, simulados gabaritados com explicação e editor integrado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
